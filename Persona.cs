@@ -6,7 +6,7 @@ public class Persona
     public int Edad { get; set; }
     public void Saludar()
     {
-        Console.WriteLine("Hola, mi nombre es " + Nombre + "Valeria " + Apellido + " Martinez " + Edad + " 22 años");
-        Console.WriteLine("Hola, mi nombre es " + Nombre + "Diego " + Apellido + " Hernandez " + Edad + " 28 años");    
+        Console.WriteLine("Hola, mi nombre es " + Nombre + " " + Apellido + "  " + Edad + " años");
+        Console.WriteLine("Hola, mi nombre es " + Nombre + " " + Apellido + "  " + Edad + " años");    
     } 
 }
